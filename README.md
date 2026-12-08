@@ -17,6 +17,18 @@ The objective was to identify operational bottlenecks, understand performance va
 - Understand ticket distribution by request category, issue type, severity, and priority.
 - Identify process gaps and recommend operational improvements.
 
+ ##   📂 Project Files
+
+The complete project resources are available below:
+
+| Project Resource | Description |
+|---|---|
+| 📊 Excel Workbook | [View Excel Analysis & Interactive Dashboard](https://docs.google.com/spreadsheets/d/1Su2baQBjk5yE1Q8r9nwAZH8e5GQCqEkj/edit?usp=sharing) |
+| 📽️ PowerPoint Presentation | Available in this GitHub repository |
+| 📄 Project Documentation | Available in this GitHub repository |
+
+**Note:** The Excel workbook is hosted on Google Drive because of GitHub's browser upload size limit.
+
 ## Tools & Technologies
 
 - Microsoft Excel
